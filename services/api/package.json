@@ -1,0 +1,19 @@
+{
+  "name": "kebda-egy-api",
+  "private": true,
+  "type": "module",
+  "main": "dist/functions/*.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "func start"
+  },
+  "dependencies": {
+    "@azure/functions": "latest",
+    "mssql": "^12.8.4"
+  },
+  "devDependencies": {
+    "@types/mssql": "^12.3.2",
+    "@types/node": "^26.6.11",
+    "typescript": "latest"
+  }
+}

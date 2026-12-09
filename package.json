@@ -1,0 +1,9 @@
+{
+  "name": "kebda-egy",
+  "private": true,
+  "scripts": {
+    "build:web": "npm --prefix services/web run build",
+    "dev:web": "npm --prefix services/web run dev",
+    "build:api": "npm --prefix services/api run build"
+  }
+}
