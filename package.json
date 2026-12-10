@@ -1,9 +1,19 @@
 {
-  "name": "kebda-egy",
+  "name": "kebda-eg",
   "private": true,
+  "version": "0.0.0",
+  "type": "module",
   "scripts": {
-    "build:web": "npm --prefix services/web run build",
-    "dev:web": "npm --prefix services/web run dev",
-    "build:api": "npm --prefix services/api run build"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.1"
   }
 }
